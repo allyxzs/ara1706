@@ -1,0 +1,82 @@
+{
+  "routes": [
+    {
+      "name": "Serra Azul Loop",
+      "distance_km": 18.0,
+      "surface": "singletrack",
+      "profile": [
+        900,
+        1050,
+        980,
+        1300,
+        1450,
+        1200,
+        1600,
+        1500,
+        1750,
+        1400,
+        1100
+      ]
+    },
+    {
+      "name": "Rio Claro Traverse",
+      "distance_km": 12.5,
+      "surface": "dirt road",
+      "profile": [
+        620,
+        700,
+        660,
+        820,
+        790,
+        940,
+        880,
+        760,
+        640
+      ]
+    }
+  ],
+  "gear": [
+    {
+      "name": "trail shoes",
+      "grams": 580,
+      "essential": true,
+      "packed": true
+    },
+    {
+      "name": "hydration vest 1.5L",
+      "grams": 900,
+      "essential": true,
+      "packed": true
+    },
+    {
+      "name": "headlamp",
+      "grams": 90,
+      "essential": true,
+      "packed": true
+    },
+    {
+      "name": "rain jacket",
+      "grams": 210,
+      "essential": true,
+      "packed": false
+    },
+    {
+      "name": "emergency blanket",
+      "grams": 60,
+      "essential": true,
+      "packed": true
+    },
+    {
+      "name": "trekking poles",
+      "grams": 420,
+      "essential": false,
+      "packed": true
+    },
+    {
+      "name": "camera",
+      "grams": 340,
+      "essential": false,
+      "packed": false
+    }
+  ]
+}
